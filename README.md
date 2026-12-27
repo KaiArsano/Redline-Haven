@@ -1,6 +1,6 @@
 # Redline Haven — Full Game Specification & README
 
-**Version 1.0 (working title)** · Dec 27, 2026 · `@Muhammad Uzair`
+**Version 1.0 (working title)** · Dec 27, 2026 · 
 
 > **Single-player, offline, teen-rated open-world action-racing-empire game** combining a gang story, full racing mechanics, and a gathering/crafting/business sandbox—built on **Godot 4.8**, **Rust**, **C++**, and **Blender 5.2 LTS** (`bpy`).
 
